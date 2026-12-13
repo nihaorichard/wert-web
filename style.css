@@ -59,3 +59,15 @@ section{padding:44px 0}
 .menu{justify-content:center;padding:0 12px 10px}
 @media(max-width:640px){.bar{display:grid;padding:10px 12px 4px}.logo img{height:32px}}
 }
+header .bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:0 12px;padding:10px 20px}
+header .bar nav{width:auto;gap:6px}
+header .bar .lang{justify-self:start}
+header .bar .main{justify-self:end}
+header .bar .logo{justify-self:center}
+@media(max-width:640px){
+header .bar{grid-template-columns:1fr 1fr;grid-template-areas:"logo logo" "lang main";row-gap:8px;padding:10px 12px}
+header .bar .logo{grid-area:logo}
+header .bar .lang{grid-area:lang}
+header .bar .main{grid-area:main}
+header .bar nav a{padding:7px 10px;font-size:.8rem}
+}
