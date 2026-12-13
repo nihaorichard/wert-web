@@ -22,8 +22,8 @@
 <p class="lead">Berkaer Strasse 75, 99425 Weimar</p>
 <div class="map" id="map"><div><p style="margin-bottom:14px;color:#555">Die Karte wird erst nach Ihrem Klick (OpenStreetMap) geladen.</p>
 <button class="btn" id="loadmap">Karte laden</button></div></div><br>
-<a class="btn alt" href="https://www.openstreetmap.org/search?query=Weimar" target="_blank" rel="noopener">Route in OpenStreetMap</a>
-<a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=Weimar" target="_blank" rel="noopener">Route in Google Maps</a></div></section>
+<a class="btn alt" href="https://www.openstreetmap.org/search?query=Berkaer%20Stra%C3%9Fe%2075%2C%2099425%20Weimar" target="_blank" rel="noopener">Route in OpenStreetMap</a>
+<a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=Berkaer+Stra%C3%9Fe+75%2C+99425+Weimar" target="_blank" rel="noopener">Route in Google Maps</a></div></section>
 <section class="grey"><div class="wrap"><h2>Auf dem Grundstück</h2><div class="grid">
 <div class="card"><h3>Fahrradstellplätze</h3><p>Überdacht und abschließbar.</p></div>
 <div class="card"><h3>Waschsalons (3)</h3><p>Nutzung inklusive. Wäschetrockner vorhanden.</p></div>
@@ -41,7 +41,7 @@ document.getElementById("loadmap").onclick=function(){
 var f=document.createElement("iframe");
 f.title="Karte";
 f.referrerPolicy="strict-origin-when-cross-origin";
-f.src="https://www.openstreetmap.org/export/embed.html?bbox=11.30%2C50.96%2C11.35%2C51.00&layer=mapnik&marker=50.9795%2C11.3235";
+f.src="https://www.openstreetmap.org/export/embed?bbox=11.315030157566072%2C50.95900283275894%2C11.318570673465729%2C50.960599344940555&amp;layer=mapnik&amp;marker=50.959801940422274%2C11.3168004155159";
 var m=document.getElementById("map");m.innerHTML="";m.appendChild(f);};
 </script>
 <footer><div class="wrap"><span>© 2026 WERT-IMMO · Weimar</span><span><a href="impressum.html">Impressum &amp; Datenschutz</a></span></div></footer>
