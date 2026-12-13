@@ -12,47 +12,47 @@
 <body>
 <header><div class="bar">
 <nav class="lang">
-<a href="lage.html">DE</a>
-<a href="en/location.html"  class="active">EN</a>
+<a href="../wohnung.html">DE</a>
+<a href="apartment.html" class="active">EN</a>
 </nav>
 <a class="logo" href="../index.html"><img src="../images/logo.png" alt="WERT-IMMO"></a>
 <nav class="main">
-<a href="wohnung.html">Wohnung</a>
-<a href="lage.html" class="active">Lage</a>
-<a href="kontakt.html">Kontakt</a>
+<a href="apartment.html">Apartment</a>
+<a href="location.html" class="active">Location</a>
+<a href="contact.html">Contact</a>
 </nav></div></header>
-<section><div class="wrap"><h2>Lage &amp; Karte</h2>
-<p class="lead">Berkaer Strasse 75, 99425 Weimar</p>
+<section><div class="wrap"><h2>Location &amp; Map</h2>
+<p class="lead">Berkaer Straße 75, 99425 Weimar</p>
 <div class="gallery" id="gallery"></div></div></section>
 <script>
 (function(){
 var g=document.getElementById("gallery"),ext=["jpg","jpeg","png","webp"];
 function tryImg(n,k){
 if(k>=ext.length){return;}
-var im=new Image(),src="images/lage-"+n+"."+ext[k];
+var im=new Image(),src="../images/lage-"+n+"."+ext[k];
 im.onload=function(){im.className="ph";im.alt="Umgebung Bild "+n;im.loading="lazy";g.appendChild(im);tryImg(n+1,0);};
 im.onerror=function(){tryImg(n,k+1);};
 im.src=src;}
 tryImg(1,0);})();
 </script>
-<div class="map" id="map"><div><p style="margin-bottom:14px;color:#555">Die Karte wird erst nach Ihrem Klick (OpenStreetMap) geladen.</p>
-<button class="btn" id="loadmap">Karte laden</button></div></div><br>
-<a class="btn alt" href="https://www.openstreetmap.org/search?query=Berkaer%20Stra%C3%9Fe%2075%2C%2099425%20Weimar" target="_blank" rel="noopener">Route in OpenStreetMap</a>
-<a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=Berkaer+Stra%C3%9Fe+75%2C+99425+Weimar" target="_blank" rel="noopener">Route in Google Maps</a></div></section>
-<section class="grey"><div class="wrap"><h2>Auf dem Grundstück</h2><div class="grid">
-<div class="card"><h3>Außenanlagen</h3><p>Für gemeinschaftliche Nutzung, zur Erholung, gepflegt und grün</p></div>
-<div class="card"><h3>Parkplätze (3)</h3><p>GRATIS für Mieter mit Pkw</p></div>
-<div class="card"><h3>Fahrradstellplätze</h3><p>teils überdacht</p></div>
-<div class="card"><h3>Waschsalons</h3><p>mehrere, kostenlose Waschmaschinen, kostenlose Wäschetrockner</p></div>
+<div class="map" id="map"><div><p style="margin-bottom:14px;color:#555">The map (OpenStreetMap) gets loaded once you click.</p>
+<button class="btn" id="loadmap">Load map</button></div></div><br>
+<a class="btn alt" href="https://www.openstreetmap.org/search?query=Berkaer%20Stra%C3%9Fe%2075%2C%2099425%20Weimar" target="_blank" rel="noopener">Route on OpenStreetMap</a>
+<a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=Berkaer+Stra%C3%9Fe+75%2C+99425+Weimar" target="_blank" rel="noopener">Route on Google Maps</a></div></section>
+<section class="grey"><div class="wrap"><h2>On the premise</h2><div class="grid">
+<div class="card"><h3>Outdoor Lawn</h3><p>for common use, for regenaration, tidy and green</p></div>
+<div class="card"><h3>Parking lots</h3><p>FREE of charge for all tenants</p></div>
+<div class="card"><h3>Bicycle parking spaces</h3><p>partly covered</p></div>
+<div class="card"><h3>Washsaloons</h3><p>multiple free-to-use washing machines and cloth dryers</p></div>
 </div></div></section>
-<section><div class="wrap"><h2>In der Umgebung</h2><div class="grid">
-<div class="card"><h3>Direkt nebenan</h3><p>Rewe to go, Petrol (ca. 1 Min.)</p></div>
-<div class="card"><h3>Alltag</h3><p>Supermarkt, Bäckerei, Apotheke, Arztpraxis (ca. 8 Min.)</p></div>
-<div class="card"><h3>Freizeit</h3><p>Innenstadt, Park an der Ilm (ca. 10 Min.)</p></div>
+<section><div class="wrap"><h2>In close distance</h2><div class="grid">
+<div class="card"><h3>Directly next to</h3><p>Rewe to go, Petrol (ca. 1 min.)</p></div>
+<div class="card"><h3>Everyday errands</h3><p>supermarket, bakery, pharmacy, doctors (ca. 8 min.)</p></div>
+<div class="card"><h3>Leisure/free time</h3><p>Downtown, Ilm-Park (ca. 10 min.)</p></div>
 </div></div></section>
-<section><div class="wrap"><h2>ÖPNV Bus und Bahn</h2><div class="grid">
-<div class="card"><h3>SWG (Weimar)</h3><p>Linien 2, 5, 8</p></div>
-<div class="card"><h3>PVG (Bad Berka)</h3><p>Linien 114, 221, 237</p></div>
+<section><div class="wrap"><h2>Public Transportation</h2><div class="grid">
+<div class="card"><h3>SWG (to Weimar)</h3><p>Lines 2, 5, 8</p></div>
+<div class="card"><h3>PVG (to Bad Berka)</h3><p>Lines 114, 221, 237</p></div>
 </div></div></section>
 <script>
 document.getElementById("loadmap").onclick=function(){
@@ -62,6 +62,6 @@ f.referrerPolicy="strict-origin-when-cross-origin";
 f.src="https://www.openstreetmap.org/export/embed?bbox=11.315030157566072%2C50.95900283275894%2C11.318570673465729%2C50.960599344940555&amp;layer=mapnik&amp;marker=50.959801940422274%2C11.3168004155159";
 var m=document.getElementById("map");m.innerHTML="";m.appendChild(f);};
 </script>
-<footer><div class="wrap"><span>© 2026 WERT-IMMO · Weimar</span><span><a href="impressum.html">Impressum &amp; Datenschutz</a></span></div></footer>
+<footer><div class="wrap"><span>© 2026 WERT-IMMO · Weimar</span><span><a href="impressum.html">Imprint &amp; Data Privacy</a></span></div></footer>
 </body>
 </html>
