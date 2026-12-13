@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WERT-IMMO | Apartments</title>
+<meta name="description" content="WERT-IMMO Weimar: moderne 1-Zimmer-Wohnung für zukünftige Mieter.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+</head>
+<body>
+<header><div class="bar">
+<nav class="lang">
+<a href="index.html" class="active">DE</a>
+<a href="en/index.html">EN</a>
+</nav>
+<a class="logo" href="index.html"><img src="images/logo.png" alt="WERT-IMMO"></a>
+<nav class="main">
+<a href="wohnung.html" class="active">Wohnung</a>
+<a href="lage.html">Lage</a>
+<a href="kontakt.html">Kontakt</a>
+</nav></div></header>
+<section><div class="wrap"><h2>1-Raum-Apartments</h2>
+<p class="lead">geeignet für Studis, Singles, Berufseinsteiger, Zeitarbeiter</p>
+<div class="gallery" id="gallery"></div></div></section>
+<script>
+(function(){
+var g=document.getElementById("gallery"),ext=["jpg","jpeg","png","webp"];
+function tryImg(n,k){
+if(k>=ext.length){return;}
+var im=new Image(),src="images/wohnung-"+n+"."+ext[k];
+im.onload=function(){im.className="ph";im.alt="Wohnung Bild "+n;im.loading="lazy";g.appendChild(im);tryImg(n+1,0);};
+im.onerror=function(){tryImg(n,k+1);};
+im.src=src;}
+tryImg(1,0);})();
+</script>
+<section class="grey"><div class="wrap"><h2>Eckdaten</h2><div class="card"><table>
+<tr><td>Etage</td><td>Erdgeschoss und Obergeschoss verfügbar</td></tr>
+<tr><td>Räume</td><td>1 Zimmer, Bad, Flur</td></tr>
+<tr><td>Fläche</td><td>ca. 23,6 m²</td></tr>
+<tr><td>Hauptraum</td><td>kostenloses TV-Signal, bis 5G-Mobilfunkempfang</td></tr>
+<tr><td>Küchenzeile inkl.</td><td>Kühl-/Gefrierkombi, Doppelkochfeld, Spüle, Spülenschrank, Hängeschrank</td></tr>
+<tr><td>Bad</td><td>separates Bad mit Fenster, Waschbecken, WC, Dusche, Handtuchhaltern</td></tr>
+<tr><td>Flur</td><td>z. B. für Garderobe, Schuhe</td></tr>
+<tr><td>Extras</td><td>Waschmaschinennutzung, Trocknernutzung, Mieterparkplatz</td></tr>
+</table></div><br><a class="btn" href="kontakt.html">Besichtigung anfragen</a></div></section>
+<footer><div class="wrap"><span>© 2026 WERT-IMMO · Weimar</span><span><a href="impressum.html">Impressum &amp; Datenschutz</a></span></div></footer>
+</body>
+</html>
