@@ -29,7 +29,7 @@
 var g=document.getElementById("gallery"),ext=["jpg","jpeg","png","webp"];
 function tryImg(n,k){
 if(k>=ext.length){return;}
-var im=new Image(),src="images/wohnung-"+n+"."+ext[k];
+var im=new Image(),src="../images/wohnung-"+n+"."+ext[k];
 im.onload=function(){im.className="ph";im.alt="Wohnung Bild "+n;im.loading="lazy";g.appendChild(im);tryImg(n+1,0);};
 im.onerror=function(){tryImg(n,k+1);};
 im.src=src;}
