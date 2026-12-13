@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lage & Umgebung – WERT-IMMO Weimar</title>
+<meta name="description" content="WERT-IMMO Weimar: moderne 1-Zimmer-Wohnung für zukünftige Mieter.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="bar">
+<a class="logo" href="index.html"><img src="images/logo.png" alt="WERT-IMMO"></a>
+<nav>
+<a href="index.html">Start</a>
+<a href="wohnung.html">Wohnung</a>
+<a href="lage.html" class="active">Lage</a>
+<a href="kontakt.html">Kontakt</a>
+</nav></div></header>
+<section><div class="wrap"><h2>Lage &amp; Karte</h2>
+<p class="lead">Straße Nr., 99423 Weimar</p>
+<div class="map" id="map"><div><p style="margin-bottom:14px;color:#555">Die Karte wird erst nach Ihrem Klick von OpenStreetMap geladen.</p>
+<button class="btn" id="loadmap">Karte laden</button></div></div><br>
+<a class="btn alt" href="https://www.openstreetmap.org/search?query=Weimar" target="_blank" rel="noopener">Route in OpenStreetMap</a>
+<a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=Weimar" target="_blank" rel="noopener">Route in Google Maps</a></div></section>
+<section class="grey"><div class="wrap"><h2>Auf dem Grundstück</h2><div class="grid">
+<div class="card"><h3>Fahrradstellplätze</h3><p>Überdacht und abschließbar.</p></div>
+<div class="card"><h3>Waschkeller</h3><p>Gemeinschaftlich nutzbar.</p></div>
+<div class="card"><h3>Parkplätze</h3><p>Auf Anfrage verfügbar.</p></div>
+<div class="card"><h3>Garten</h3><p>Gepflegte Außenanlage.</p></div>
+</div></div></section>
+<section><div class="wrap"><h2>In der Umgebung</h2><div class="grid">
+<div class="card"><h3>Einkaufen</h3><p>Supermarkt · X Min. zu Fuß</p></div>
+<div class="card"><h3>ÖPNV</h3><p>Bushaltestelle · X Min. zu Fuß</p></div>
+<div class="card"><h3>Bahnhof</h3><p>Weimar Hbf · X Min.</p></div>
+<div class="card"><h3>Freizeit</h3><p>Park an der Ilm · X Min.</p></div>
+</div></div></section>
+<script>
+document.getElementById("loadmap").onclick=function(){
+var f=document.createElement("iframe");
+f.title="Karte";
+f.referrerPolicy="strict-origin-when-cross-origin";
+f.src="https://www.openstreetmap.org/export/embed.html?bbox=11.30%2C50.96%2C11.35%2C51.00&layer=mapnik&marker=50.9795%2C11.3235";
+var m=document.getElementById("map");m.innerHTML="";m.appendChild(f);};
+</script>
+<footer><div class="wrap"><span>© 2026 WERT-IMMO · Weimar</span><span><a href="impressum.html">Impressum &amp; Datenschutz</a></span></div></footer>
+</body>
+</html>
