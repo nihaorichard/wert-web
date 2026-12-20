@@ -1,11 +1,10 @@
 (function () {
   // ===== MAIN SETTINGS: change only here =====
   var CONFIG = {
-    url:   "https://forms.gle/ZHPfQTWzduM6aAM49",
-    image: "images/forms-button.png",   // square PNG; overwrite this file to replace it
-    x: "20px",     // distance from the LEFT edge
-    y: "120px",    // distance from the TOP edge
-    size: "96px",  // width = height
+    url:   "https://forms.gle/YOUR-FORM-ID",
+    image: "images/forms-button.png",
+    margin: "16px",                    // same distance to the right AND bottom
+    size: "clamp(64px, 18vmin, 96px)", // scales with screen: min 64px, max 96px
     altDe: "Besichtigung anfragen",
     altEn: "Request a viewing",
     newTab: true
@@ -13,7 +12,6 @@
   // ============================================
 
   var isEn = location.pathname.indexOf("/en/") !== -1;
-  // base path of the repo, derived from where this script is loaded
   var base = document.currentScript.src.replace(/js\/forms-button\.js.*$/, "");
 
   var a = document.createElement("a");
@@ -21,7 +19,8 @@
   if (CONFIG.newTab) { a.target = "_blank"; a.rel = "noopener"; }
   a.style.cssText =
     "position:fixed;z-index:9999;display:block;" +
-    "left:" + CONFIG.x + ";top:" + CONFIG.y + ";" +
+    "right:calc(" + CONFIG.margin + " + env(safe-area-inset-right, 0px));" +
+    "bottom:calc(" + CONFIG.margin + " + env(safe-area-inset-bottom, 0px));" +
     "width:" + CONFIG.size + ";height:" + CONFIG.size + ";";
 
   var img = document.createElement("img");
