@@ -3,10 +3,10 @@
   var CONFIG = {
     url:   "https://forms.gle/ZHPfQTWzduM6aAM49",
     image: "images/forms-button.png",
-    margin: "16px",                    // same distance to the right AND bottom
-    size: "clamp(64px, 18vmin, 96px)", // scales with screen: min 64px, max 96px
-    altDe: "Besichtigung anfragen",
-    altEn: "Request a viewing",
+    margin: "14px",                    // same distance to the right AND bottom
+    size: "clamp(48px, 18vmin, 96px)", // scales with screen: min 64px, max 96px
+    altDe: "HAVARIE",
+    altEn: "EMERGENCY",
     newTab: true
   };
   // ============================================
